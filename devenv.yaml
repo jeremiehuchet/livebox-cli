@@ -1,6 +1,12 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
 inputs:
   fenix:
     url: github:nix-community/fenix
+    inputs:
+      nixpkgs:
+        follows: nixpkgs
+  git-hooks:
+    url: github:cachix/git-hooks.nix
     inputs:
       nixpkgs:
         follows: nixpkgs
